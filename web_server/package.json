@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.html",
   "scripts": {
-    "start": "node router.js",
-    "dev": "nodemon router.js",
+    "start": "node init && node router.js",
+    "dev": "node init && nodemon router.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
